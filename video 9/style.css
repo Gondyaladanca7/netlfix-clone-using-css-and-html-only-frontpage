@@ -1,0 +1,31 @@
+p{
+    background-color: beige;
+}
+
+a{
+    background-color: rgb(241, 219, 224);
+}
+body{
+    background-color: rgb(220, 206, 206);
+}
+div{
+    background-color: rgb(77, 227, 227);
+}
+span{
+    color: rgb(21, 2, 2);
+}
+title{
+    background-color: rgb(66, 116, 162);
+}
+.red{
+    color: rgba(240, 33, 88, 0.967);
+}
+#thirddiv{
+    background-color: rgb(11, 2, 11);
+}
+.blue{
+    background-color: rgb(8, 2, 2);
+}
+#seconddiv{
+    color: blue;
+}

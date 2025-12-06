@@ -1,0 +1,100 @@
+body {
+    background-color: rgb(235, 235, 147);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+nav {
+    background-color: rgb(108, 80, 172);
+    color: rgb(87, 110, 130);
+    padding: 20px;
+}
+
+ul li {
+    display: inline-block;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* FLEX CONTAINER FOR BOX 1 & BOX 2 */
+.box-container {
+    display: flex;
+    justify-content: center;   /* center the pair */
+    gap: 100px;                 /* space between boxes */
+    margin-top: 3px;
+}
+
+/* BOXES */
+.box1, .box2 {
+    background-color: aqua;
+    padding: 10px;
+    border: solid black;
+    width: 405px;
+    height: 1005px;
+    text-align: center;
+    font-size: larger;
+    font-weight: bolder;
+}
+/* Middle box */
+.middlebox {
+    background-color: rgb(55, 49, 49);
+    color: rgb(6, 248, 90);
+    padding: 20px;
+    margin: 50px;
+    border-radius: 70px;
+    text-align: center;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+/* Icon */
+.icon {
+    position: fixed;        /* stays on screen */
+    bottom: 20px;           /* distance from bottom */
+    right: 20px;            /* distance from right */
+    
+    width: 110px;            /* circle size */
+    height: 100px;
+    background-color: rgb(210, 133, 31);
+    border-radius: 50%;     /* perfect circle */
+
+    display: flex;          /* center the text */
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bolder;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    cursor:pointer;
+
+}
+
+
+
+ul li a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+
+footer nav{
+    background-color: rgb(13, 38, 59);
+    color: aqua;
+    text-align: center;
+    font-weight: bold;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 50px;
+    margin: 1px;
+    border-radius: 100px;
+}

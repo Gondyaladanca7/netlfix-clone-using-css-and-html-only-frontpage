@@ -1,0 +1,54 @@
+h1{
+    background-color: rgb(245, 240, 240);
+}
+h1{
+    color: rgb(247, 162, 4);
+}
+ .red{
+    color: cadetblue;
+ }
+
+ #mass{
+    background-color: rgb(20, 20, 63);
+    color: rgb(231, 231, 186);
+ }
+p{
+    color: aliceblue;
+    background-color: blueviolet;
+}
+div h2{
+    background-color: rgb(221, 166, 83);
+    color: brown;
+}
+
+div h1{
+    background-color: rgb(120, 92, 49);
+    color: black;
+}
+
+body{
+
+    color: rgb(111, 63, 4);
+    background-color: beige;
+   
+}
+
+.box{
+    color: blue;
+    background-color: aqua;
+
+}
+.box2 {
+    color: brown;
+    background-color: rgb(7, 126, 230);
+     padding: 10px;
+    border: 30px;
+    margin: 15px;
+}
+
+.box1{
+    background-color: rgb(7, 126, 230);
+    padding: 10px;
+    border: 40px;
+    margin: 30px;
+}

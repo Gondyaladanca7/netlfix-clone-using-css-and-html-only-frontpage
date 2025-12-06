@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  border: 10px solid black;
+  padding: 10px;
+  margin: 5px;
+  color: aliceblue;
+  background-color: rgb(89, 111, 111);
+
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+.logo {
+  margin: 20px;
+  padding: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: grey;
+  color: aqua;
+  border-radius: 20px;
+}
+.mid {
+  list-style: none;
+  padding: 5px 10px;
+  margin: 10px 5px;
+
+  flex-grow: 2;       /* middle section takes extra space */
+  display: flex;
+  justify-content: center; /* center the group */
+  gap: 70px;          /* space between each link */
+
+  font-size: large;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: bold;
+}
+.endlogo .downbutton {
+  padding: 10px 25px;     /* makes button taller and wider */
+  font-size: 19px;        /* bigger text */
+  font-weight: bold;      
+  border-radius: 7px;    /* rounded corners */ 
+  background-color: rgb(222, 196, 196); 
+  color: rgb(6, 9, 8); 
+  cursor: pointer;        /* makes it look clickable */
+  transition: 0.3s;       /* smooth hover effect */
+}
+
+.endlogo .downbutton:hover {
+  background-color: rgb(4, 110, 6); 
+  color: rgb(218, 221, 23); 
+}
+
+
+
+
+.endlogo a:link {
+  color: rgb(8, 233, 158);
+  background-color: rgb(147, 132, 132);
+}
+.endlogo a:hover {
+  color: rgb(218, 221, 23);
+  background-color: rgb(4, 110, 6);
+}
+.endlogo a:active {
+  color: rgb(231, 225, 227);
+  background-color: rgb(223, 132, 13);
+}
+
+.container {
+  border: 2px solid black;
+  padding: 20px 30px;
+  margin: 50px 20px;
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftside {
+  border: 2px solid rgb(144, 192, 160);
+  text-align: center;
+  font-size: larger;
+  padding: 5px 10px;
+  margin: 10px 3px;
+  background-color: bisque;
+}
+
+.rightside {
+  border: 2px solid rgb(153, 68, 68);
+  text-align: center;
+  font-size: larger;
+  padding: 5px 10px;
+  margin: 10px 3px;
+
+  background-color: bisque;
+}

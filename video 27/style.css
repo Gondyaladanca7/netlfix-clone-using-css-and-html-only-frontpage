@@ -1,0 +1,146 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL */
+body {
+  background-color: #574848;
+  color: aliceblue;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+  padding: 20px;
+}
+
+/* ----------------------------------------------------
+   BOXES SECTION
+---------------------------------------------------- */
+.boxes {
+  margin-bottom: 30px;
+}
+
+.boxes h2 {
+  margin-bottom: 10px;
+}
+
+.boxes .box {
+  border: 2px solid rgb(194, 152, 152);
+  padding: 8px;
+  margin: 6px 0;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+}
+
+/* ----------------------------------------------------
+   LINK SECTION
+---------------------------------------------------- */
+.link {
+  border: 2px solid whitesmoke;
+  font-family: cursive;
+  font-size: 32px;
+  width: fit-content;
+  margin: 20px auto;
+  border-radius: 30px;
+  padding: 10px 20px;
+  background-color: rgb(168, 132, 85);
+  text-align: center;
+}
+
+.link a {
+  text-decoration: underline;
+  color: bisque;
+  font-size: 28px;
+}
+
+.link a:hover {
+  color: rgb(209, 21, 21);
+}
+
+.link a:active {
+  color: rgb(108, 19, 19);
+}
+
+/* ----------------------------------------------------
+   IMAGE
+---------------------------------------------------- */
+img {
+  margin: 20px 0;
+  border-radius: 12px;
+  display: block;
+}
+
+/* ----------------------------------------------------
+   INPUT + SELECT SECTION
+---------------------------------------------------- */
+label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+input[type="text"] {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  outline: none;
+}
+
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+}
+
+/* ----------------------------------------------------
+   AUDIO AND VIDEO
+---------------------------------------------------- */
+audio,
+video {
+  display: block;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+/* ----------------------------------------------------
+   YOUTUBE EMBED
+---------------------------------------------------- */
+iframe {
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+/* ----------------------------------------------------
+   SOMETHING BOX
+---------------------------------------------------- */
+.something {
+  margin-top: 30px;
+}
+
+.something h3 {
+  margin-bottom: 10px;
+}
+
+/* COOL BOX DESIGN */
+.something div{
+  border: 2px solid rgba(5, 0, 0, 0.6);
+  padding: 12px 16px;
+  margin: 6px ;
+  background: rgba(81, 109, 181, 0.08);
+  border-radius: 12px;
+  color: rgb(0, 0, 0);
+
+  /* New additions */
+  backdrop-filter: blur(6px);
+  box-shadow: 0px 4px 12px rgba(18, 211, 198, 0.15);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.something div :nth-child(2):hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(146, 87, 87, 0.15);
+  box-shadow: 0px 8px 20px rgba(205, 148, 148, 0.3);
+  border-color: rgb(149, 102, 102);
+}

@@ -1,0 +1,40 @@
+:root {
+    --primary-color: #237fc0cc;
+    --secondary-color: #6ae4fdcc;
+    --text-color: white;
+}
+
+nav {
+    background-color: rgb(1, 5, 5);   /* fallback */
+    background-color: var(--secondary-color); /* main */
+    padding: 10px 15px;
+}
+
+
+body {
+    background-color: rgb(205, 205, 183);   /* fallback */
+    background-color: var(--primary-color); /* main */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+
+/* NAV LINKS */
+ul li {
+    list-style: none;
+    display: inline;
+    padding: 25px;
+    font-weight: bold;
+}
+
+ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+}

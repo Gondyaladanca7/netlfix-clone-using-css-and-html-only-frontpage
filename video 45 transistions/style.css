@@ -1,0 +1,38 @@
+.container {
+  border: 2px solid black;
+  width: 80vm;
+  height: 80vh;
+  padding: 5px 20px;
+  background-color: beige;
+}
+
+.box {
+  background-color: red;
+  border-radius: 70px;
+  border: 2px blue;
+   width: 121px;
+  height: 121px;
+  left:0;
+  position: absolute;
+  animation: animateX 4s linear infinite ,animateY 2s ease-out infinite alternate
+
+}
+
+   @keyframes animateX {
+            from{
+                left: 0;
+            }
+            to{
+                left: 80%;
+            }
+        }
+
+        @keyframes animateY {
+           from{
+                bottom: 0;
+            }
+            to{
+                bottom: 90% ;
+            }
+        }
+   

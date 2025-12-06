@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --color: orange;
+    --seccolor: rgb(126, 71, 71);
+    --defpad: 25px;
+    --defop: 0.6;
+}
+
+.nav {
+    background-color: aliceblue;
+    padding: var(--defpad);
+}
+
+ul {
+    display: flex;
+}
+
+ul li {
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid black;
+    list-style: none;
+    cursor: pointer;
+    opacity: 1;
+}
+
+ul li:first-child {
+    background-color: var(--color);
+}
+ul li:nth-child(2) {
+    background-color: rgb(36, 217, 48);
+}
+ul li:nth-child(3) {
+    background-color: rgb(173, 170, 246);
+}
+
+.container {
+    background: linear-gradient(
+        to right,
+        var(--seccolor),
+        rgb(121, 134, 121),
+        rgb(1, 1, 161)
+    );
+    padding: 30px;
+}

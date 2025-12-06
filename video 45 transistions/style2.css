@@ -1,0 +1,32 @@
+.container {
+  border: 2px solid black;
+  width: 80vm;
+  height: 80vh;
+  padding: 5px 20px;
+  background-color: beige;
+}
+
+
+transiton   
+.box {
+  border: 2px solid black;
+  width: 8vm;
+  height: 8vh;
+  animation:animateX 3s ease-in-out 1s alternate;  
+}
+
+.translate{
+    transform: translatex(10vw),translatey(10vh);
+    scale: 2;
+    background-color: blue;
+
+}
+
+@keyframes animateX {
+from{
+    left: 0;
+            }
+            to{
+                left: 80%;
+            }
+        }
